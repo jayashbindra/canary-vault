@@ -1,6 +1,6 @@
 # CanaryVault — Two-Way Banking Security & Self-Defending Data Platform
 
-**CanaryVault** is a two-sided banking cybersecurity platform engineered for both **live hackathon demos** and **Final Year Engineering Projects**:
+**CanaryVault** is a two-sided banking cybersecurity platform 
 
 1. **Protects Everyday Citizens:** Stops UPI/QR scams, lookalike phishing links, fake bank calls, silent data leaks, and "digital arrest" video coercion *before* money is lost.
 2. **Protects Banks & SOC Teams:** Plants watermarked **Canary Decoy honeytokens** inside non-core CRMs, loan spreadsheets, and vendor portals so silent insider breaches and ₹1 penny-drop test transfers trigger instant automated WebSocket lockdowns.
