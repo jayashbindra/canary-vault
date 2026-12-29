@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="cv-shield" x1="12" y1="6" x2="52" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#06B6D4"/>
+      <stop offset="55%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="#070B14"/>
+  <path d="M32 7L51 14.5V29.5C51 42.1 42.8 52.4 32 56.8C21.2 52.4 13 42.1 13 29.5V14.5L32 7Z" fill="#0D1424" stroke="url(#cv-shield)" stroke-width="2.75" stroke-linejoin="round"/>
+  <path d="M23.5 31.5C23.5 26.2 27.6 22 33 22C36.6 22 39.2 23.6 40.8 25.8L44 26.8L40.4 29.2C39.8 34.4 35.6 38.6 30.2 38.6C27.2 38.6 24.4 37.3 22.5 35.1L27 33.4C25.2 32.8 23.5 32.2 23.5 31.5Z" fill="#06B6D4"/>
+  <circle cx="35.6" cy="26.4" r="1.4" fill="#070B14"/>
+  <path d="M32 41V46" stroke="#10B981" stroke-width="2.5" stroke-linecap="round"/>
+</svg>

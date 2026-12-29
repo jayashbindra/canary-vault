@@ -1,0 +1,18 @@
+{
+  "name": "CanaryVault",
+  "short_name": "CanaryVault",
+  "description": "Two-way banking security, scam radar, isolated bank aliases, and live mutual bank call verification.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#070B14",
+  "theme_color": "#070B14",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icons/canary-shield.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
